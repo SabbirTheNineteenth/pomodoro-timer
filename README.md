@@ -16,19 +16,3 @@ A Pomodoro focus timer built with **Next.js 15**, **TypeScript**, and **Tailwind
 
 Next.js (App Router) · TypeScript · Tailwind CSS v4 · Framer Motion · Lucide icons
 
-## Getting started
-
-```bash
-npm install
-npm run dev      # http://localhost:3006
-```
-
-## How it works
-
-- `usePomodoro` (`src/hooks/use-pomodoro.ts`) holds all the logic: a 1-second interval drives the countdown, switching modes resets the clock, and completed focus sessions are counted.
-- The circular progress is drawn with an SVG `<circle>` using `stroke-dasharray` / `stroke-dashoffset` (`src/components/timer-ring.tsx`).
-- Custom durations and the session count persist via a reusable `useLocalStorage` hook.
-
-## Customization
-
-Change default durations and the sessions-per-cycle in `src/types/pomodoro.ts`.
